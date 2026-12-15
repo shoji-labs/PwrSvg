@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/shoji-labs/PwrSvg/compare/v1.0.6...v1.0.7) (2026-12-15)
+
+
+### Bug Fixes
+
+* name Shoji Labs as PwrSvg's author ([#1](https://github.com/shoji-labs/PwrSvg/issues/1)) ([0101228](https://github.com/shoji-labs/PwrSvg/commit/0101228fe034b707afdca41949adbfe4684e4de3))
+
 ## [1.0.6](https://github.com/shoji-labs/PwrSvg/compare/v1.0.5...v1.0.6) (2026-11-27)
 
 
