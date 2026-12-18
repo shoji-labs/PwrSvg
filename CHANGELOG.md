@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/shoji-labs/PwrSvg/compare/v1.0.7...v1.1.0) (2026-12-18)
+
+
+### Features
+
+* ship a Claude Code skill that teaches PwrSvg ([#3](https://github.com/shoji-labs/PwrSvg/issues/3)) ([a69104d](https://github.com/shoji-labs/PwrSvg/commit/a69104d3b0efb34dd118d356271d30402921606a))
+
 ## [1.0.7](https://github.com/shoji-labs/PwrSvg/compare/v1.0.6...v1.0.7) (2026-12-15)
 
 
