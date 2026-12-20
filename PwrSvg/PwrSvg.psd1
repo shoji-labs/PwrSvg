@@ -48,5 +48,4 @@
     }
 
     # Help file
-    HelpInfoURI = 'https://github.com/shoji-labs/PwrSvg'
 }

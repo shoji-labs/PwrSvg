@@ -1,6 +1,8 @@
 # PwrSvg
 PowerShell module for rendering SVG files to raw image buffers using SkiaSharp, optimized for terminal and pipeline integration.
 
+**Documentation:** [shoji-labs.github.io/docs/pwrsvg](https://shoji-labs.github.io/docs/pwrsvg/). `Get-Help <command> -Online` opens a command's page.
+
 ## Demo
 
 See PwrSvg in action with terminal graphics rendering:
