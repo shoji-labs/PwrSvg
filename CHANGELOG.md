@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/shoji-labs/PwrSvg/compare/v1.1.0...v1.1.1) (2026-12-20)
+
+
+### Bug Fixes
+
+* open each command's docs page from Get-Help -Online ([#5](https://github.com/shoji-labs/PwrSvg/issues/5)) ([2978298](https://github.com/shoji-labs/PwrSvg/commit/29782980e720c7011a376902a24530a65329fbaa))
+
 ## [1.1.0](https://github.com/shoji-labs/PwrSvg/compare/v1.0.7...v1.1.0) (2026-12-18)
 
 
