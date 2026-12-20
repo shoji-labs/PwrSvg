@@ -9,7 +9,7 @@ namespace PwrSvg
     /// <summary>
     /// ConvertTo-Png cmdlet for converting SVG files to PNG format
     /// </summary>
-    [Cmdlet(VerbsData.ConvertTo, "Png", DefaultParameterSetName = "FromPath")]
+    [Cmdlet(VerbsData.ConvertTo, "Png", DefaultParameterSetName = "FromPath", HelpUri = "https://shoji-labs.github.io/docs/pwrsvg/convertto-png")]
     [OutputType(typeof(MemoryStream), typeof(FileInfo))]
     public class ConvertToPngCommand : PSCmdlet
     {

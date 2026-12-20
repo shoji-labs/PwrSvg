@@ -34,8 +34,11 @@ function Out-ConsoleSvg {
     
     .NOTES
     This function requires the Sixel module, which is automatically loaded as a module dependency.
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrsvg/out-consolesvg
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrsvg/out-consolesvg')]
     param(
         [Parameter(
             Mandatory = $true,
